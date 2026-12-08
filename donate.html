@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sponsor a Child — Rooted</title>
+  <meta name="description" content="Sponsor a child in South Sudan — education, health, mentorship or nutrition. Secure PayPal checkout.">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="site-header">
+    <div class="container">
+      <div class="contact-info">
+        <a href="tel:+211923633316"><i class="fas fa-phone" aria-hidden="true"></i> +211 923-633-316</a>
+        <a class="dis" href="mailto:info@cushdevelopmentagency.org">@cushdevelopmentagency.org</a>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-nav">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary">
+        <a class="logo" href="./index.html" aria-label="Rooted — home">
+          <img src="./img/logo (1).png" alt="" width="44" height="44">
+          <h1>Rooted<span class="lead">.</span></h1>
+        </a>
+        <ul class="nav-links">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./about.html">About</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+        <a href="./donate.html" class="btn nav-cta" aria-current="page">Donate</a>
+        <button class="hamburger-button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </nav>
+    </div>
+    <div class="mobile-menu" id="mobile-menu" data-open="false" aria-hidden="true">
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./contact.html">Contact</a></li>
+      </ul>
+      <a href="./donate.html" class="btn">Donate</a>
+    </div>
+  </header>
+
+  <div class="flag-rule" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="page-hero__media" aria-hidden="true">
+        <img src="./img/Joyfull.jpg" alt="" width="1600" height="900">
+      </div>
+      <div class="container page-hero__content">
+        <p class="eyebrow">Sponsor a Child</p>
+        <h1>Your gift lights up hope and possibility.</h1>
+        <p>Thank you for considering making a difference. Every sponsorship is directed to a verified programme.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="donate-layout">
+          <aside class="donate-aside reveal">
+            <p class="eyebrow">Why give</p>
+            <h2>Three steps from your gift to a child's future.</h2>
+            <p>Our verified PayPal checkout takes less than a minute. Funds are directed to the programme you choose — education, health, mentorship or nutrition.</p>
+            <ul class="impact-list">
+              <li><i class="fas fa-check" aria-hidden="true"></i> <span>Education: tuition, uniforms, books and materials.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> <span>Health: check-ups, treatment, malaria &amp; HIV awareness.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> <span>Mentorship: safe spaces and trusted adults.</span></li>
+              <li><i class="fas fa-check" aria-hidden="true"></i> <span>Nutrition: reliable daily meals at school.</span></li>
+            </ul>
+          </aside>
+
+          <div class="donate-panel">
+            <h3>Enter your sponsorship amount</h3>
+            <p style="color:var(--muted); font-size:var(--step--1); margin-bottom: var(--space-3);">Choose a suggested amount or enter your own.</p>
+            <div class="amounts" role="group" aria-label="Suggested amounts">
+              <button type="button" data-amount="25" aria-pressed="false">$25</button>
+              <button type="button" data-amount="50" aria-pressed="false">$50</button>
+              <button type="button" data-amount="100" aria-pressed="false">$100</button>
+              <button type="button" data-amount="250" aria-pressed="false">$250</button>
+            </div>
+            <input
+              type="number"
+              id="donation-amount"
+              class="amount-input"
+              placeholder="Amount in USD"
+              min="1"
+              step="1"
+              inputmode="decimal"
+              aria-label="Donation amount in US dollars"
+            >
+            <!-- PayPal button mounts here; ID preserved -->
+            <div id="btn-paypal-checkout"></div>
+            <p class="secure-note"><i class="fas fa-lock" aria-hidden="true"></i> Secure checkout via PayPal</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2>Prefer to talk first?</h2>
+          <p>Our team is happy to answer any question about sponsorship before you give.</p>
+        </div>
+        <div style="display:flex; gap:var(--space-2); flex-wrap:wrap;">
+          <span data-magnetic><a href="./contact.html" class="btn">Contact us</a></span>
+          <span data-magnetic><a href="./index.html#sponsor" class="btn btn--ghost" style="--btn-fg:var(--ink); border-color: rgb(14 27 20 / 0.3);">See programmes</a></span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Rooted<span class="lead" style="color:var(--ochre)">.</span></h4>
+          <p style="max-width:44ch">Sponsoring ugandan children toward education, health and dignity — one child at a time.</p>
+          <div class="footer-flag" aria-hidden="true"><span></span><span></span><span></span></div>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./blog.html">Blog</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+211923633316">+211 923-633-316</a></li>
+            <li><a href="mailto:info@sponsordevelopmentagency.org">info@sponsordevelopmentagency.org</a></li>
+          </ul>
+          <ul style="flex-direction:row; gap:1rem; margin-top:1rem">
+            <li><a href="#" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Sponsor Development Agency Ltd. — All rights reserved.</p>
+        <p>Rooted in dignity · Built with care</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PayPal / Braintree — unchanged from original -->
+  <script src="https://www.paypalobjects.com/donate/sdk/donate-sdk.js" charset="UTF-8"></script>
+  <script src="https://www.paypalobjects.com/api/checkout.js" data-version-4></script>
+  <script src="https://js.braintreegateway.com/web/3.39.0/js/client.min.js"></script>
+  <script src="https://js.braintreegateway.com/web/3.39.0/js/paypal-checkout.min.js"></script>
+
+  <script>
+    /* PayPal config — client ID preserved verbatim from original */
+    document.querySelectorAll('.amounts [data-amount]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.amounts [data-amount]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
+        btn.setAttribute('aria-pressed', 'true');
+        document.getElementById('donation-amount').value = btn.dataset.amount;
+      });
+    });
+
+    window.addEventListener("load", function () {
+      if (!window.paypal || !paypal.Button) {
+        console.warn('PayPal SDK not available.');
+        return;
+      }
+      paypal.Button.render({
+        env: 'production',
+        style: {
+          label: 'checkout',
+          size: 'responsive',
+          shape: 'pill',
+          color: 'gold',
+          layout: 'vertical'
+        },
+        client: {
+          sandbox: '',
+          production: 'AY_sSHjMS4-EwOeQ8ApWrBhROEyXfmiaZ10BDEpADVfq_HA_lPj8Kxjp2_vMwMi9ZDsVjfncBu6pNUEK'
+        },
+        funding: {
+          allowed: [ paypal.FUNDING.CARD, paypal.FUNDING.ELV ]
+        },
+        payment: function (data, actions) {
+          const amount = parseFloat(document.getElementById('donation-amount').value);
+          if (!amount || amount <= 0) {
+            alert('Please choose an amount first.');
+            return Promise.reject(new Error('No amount'));
+          }
+          return actions.payment.create({
+            payment: {
+              transactions: [{ amount: { total: amount.toFixed(2), currency: 'USD' } }]
+            }
+          });
+        },
+        onAuthorize: function (data, actions) {
+          return actions.payment.execute().then(function () {
+            console.log({
+              intent: data.intent,
+              orderID: data.orderID,
+              payerID: data.payerID,
+              paymentID: data.paymentID,
+              paymentToken: data.paymentToken
+            });
+          });
+        },
+        onCancel: function (data) { console.log(data); }
+      }, '#btn-paypal-checkout');
+    });
+  </script>
+
+  <script defer src="./js/script.js"></script>
+  <script defer src="./js/main.js"></script>
+</body>
+</html>
