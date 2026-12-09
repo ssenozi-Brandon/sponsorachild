@@ -234,17 +234,31 @@ p  { font-size: var(--step-0); max-width: 68ch; }
 .nav-cta { margin-left: var(--space-2); }
 
 /* ---------- Hamburger ---------- */
+/* ---------- Hamburger ---------- */
 .hamburger-button {
   display: none;
-  padding: 0.5rem;
+  padding: 0.65rem 0.75rem;
   border-radius: var(--radius);
-}
-.hamburger-button .hamburger-line {
-  width: 26px; height: 2px;
   background: var(--ink);
+  border: 1px solid var(--ink);
+  cursor: pointer;
+  line-height: 0;
+  z-index: 60;
+  transition: background var(--dur-1), border-color var(--dur-1);
+}
+.hamburger-button:hover { background: var(--ink-soft); }
+
+.hamburger-button .hamburger-line {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background: var(--sand);
   margin: 5px 0;
   transition: transform var(--dur-2) var(--ease-out), opacity var(--dur-1);
 }
+.hamburger-button[aria-expanded="true"] .hamburger-line:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+.hamburger-button[aria-expanded="true"] .hamburger-line:nth-child(2) { opacity: 0; }
+.hamburger-button[aria-expanded="true"] .hamburger-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 .hamburger-button[aria-expanded="true"] .hamburger-line:nth-child(1) { transform: translateY(7px) rotate(45deg); }
 .hamburger-button[aria-expanded="true"] .hamburger-line:nth-child(2) { opacity: 0; }
 .hamburger-button[aria-expanded="true"] .hamburger-line:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }

@@ -16,25 +16,31 @@
     window.addEventListener('scroll', onScroll, { passive: true });
   }
 
-  /* ---------- Accessible mobile menu ---------- */
+  /* ---------- Accessible mobile menu (idempotent) ---------- */
   const burger = document.querySelector('.hamburger-button');
   const menu = document.querySelector('.mobile-menu');
-  if (burger && menu) {
+  if (burger && menu && !burger.dataset.menuWired) {
+    burger.dataset.menuWired = 'true';
+
     const setOpen = (open) => {
       burger.setAttribute('aria-expanded', String(open));
       menu.setAttribute('data-open', String(open));
+      menu.setAttribute('aria-hidden', String(!open));
       document.body.dataset.menuOpen = String(open);
       if (open) menu.querySelector('a')?.focus();
     };
+
     burger.addEventListener('click', () => {
       setOpen(burger.getAttribute('aria-expanded') !== 'true');
     });
+
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && burger.getAttribute('aria-expanded') === 'true') {
         setOpen(false);
         burger.focus();
       }
     });
+
     // Focus trap (light)
     menu.addEventListener('keydown', (e) => {
       if (e.key !== 'Tab') return;
@@ -44,8 +50,11 @@
       if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
+
     // Close on nav click
-    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+    menu.querySelectorAll('a').forEach(a =>
+      a.addEventListener('click', () => setOpen(false))
+    );
   }
 
   /* ---------- Reveal fallback (no GSAP) ---------- */
